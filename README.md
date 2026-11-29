@@ -2,6 +2,10 @@
 
 ### AI-Powered Cyber Threat Detection and Attack Chain Analysis
 
+🔗 **Live Dashboard:** https://tharangini2005.github.io/Chronosynaptic-Cyber-Threat-Intelligence/
+
+> Note: the live link hosts the interactive **dashboard** (frontend). The Python ML pipeline and FastAPI backend run locally.
+
 ## Overview
 
 Chronosynaptic Intelligence is a machine learning-based cybersecurity project designed to identify suspicious network activities, detect potential cyber threats, and support the analysis of multi-stage attack patterns.
