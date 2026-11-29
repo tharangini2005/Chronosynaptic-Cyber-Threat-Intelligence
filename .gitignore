@@ -1,0 +1,43 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ---- Virtual environments ----
+venv/
+venv_broken/
+venv_new/
+env/
+.venv/
+
+# ---- Node / frontend ----
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+dist/
+.vite/
+
+# ---- Data & models (too large for git) ----
+dataset/
+models/threat_detection_model.pkl
+*.parquet
+*.h5
+*.hdf5
+
+# ---- Logs & runtime output ----
+logs/
+backups/
+*.log
+
+# ---- Secrets / local config ----
+.env
+.env.*
+*.local
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
