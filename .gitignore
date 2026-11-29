@@ -36,6 +36,18 @@ backups/
 .env.*
 *.local
 
+# ---- Dev backups / snapshots (keep local, exclude from repo) ----
+*_backup.py
+*_backup2.py
+*_live_backup.py
+*_before_*.py
+*_broken*.py
+*_corrupted*.py
+*_indent_error.py
+*_working.py
+*_STABLE_*.py
+*.py.save
+
 # ---- OS / editor ----
 .DS_Store
 Thumbs.db
