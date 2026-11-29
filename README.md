@@ -105,7 +105,7 @@ Chronosynaptic-Cyber-Threat-Intelligence/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Chronosynaptic-Cyber-Threat-Intelligence.git
+git clone https://github.com/tharangini2005/Chronosynaptic-Cyber-Threat-Intelligence.git
 ```
 
 ### 2. Navigate to the project
